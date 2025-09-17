@@ -1,0 +1,137 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: grey;
+}
+
+header {
+  background-color:indianred;
+  color: darkseagreen;
+  padding: 10px 0;
+}
+
+.navigation ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.navigation ul li {
+  margin: 0 20px;
+}
+
+.navigation a {
+  color: fuchsia;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.navigation a:hover {
+  color: orchid;
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  color: violet;
+  background-color: darkorange;
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 10px;
+  z-index: 10;
+}
+
+/* Main Content Styles */
+.hero {
+  text-align: center;
+  margin: 20px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border: 5px solid palevioletred;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.content {
+  text-align: center;
+  padding: 20px;
+}
+
+.about {
+  text-align: center;
+  padding: 20px;
+}
+
+.images {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.images img {
+  max-width: 45%;
+  height: auto;
+  border: 5px solid whitesmoke;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Gallery Styles */
+.gallery {
+  padding: 20px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+  border: 5px solid red;
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.1);
+}
+
+.gallery-grid img:nth-child(even) {
+  border-radius: 20px;
+}
+
+/* Flexbox for Navigation */
+.navigation {
+  display: flex;
+  justify-content: center;
+}
+
+.navigation a {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color:plum;
+  border-radius: 5px;
+}
+
+.navigation a:hover {
+  background-color: yellow;
+}
